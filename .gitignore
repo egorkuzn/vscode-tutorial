@@ -1,0 +1,7 @@
+.vscode/**
+main.dSYM/**
+main
+build/**
+CMakeFiles/**
+лекция vscode.pptx
+.gitignore
